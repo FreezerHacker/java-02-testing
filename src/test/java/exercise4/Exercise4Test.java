@@ -37,4 +37,14 @@ public class Exercise4Test {
         assertThat(objects).containsExactlyInAnyOrder(dog, car, number, otherthing);
     }
 
+    @Test
+    public void objectsInsertionCheckOneTime() {
+        objects.add(dog);
+        objects.add(car);
+        objects.add(otherthing);
+        objects.add(number);
+
+        assertThat(objects).containsOnlyOnce(car);
+    }
+
 }
