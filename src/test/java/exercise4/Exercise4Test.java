@@ -27,4 +27,14 @@ public class Exercise4Test {
         assertThat(objects).containsExactly(dog, car, otherthing, number);
     }
 
+    @Test
+    public void objectsInsertionDesorder() {
+        objects.add(dog);
+        objects.add(car);
+        objects.add(otherthing);
+        objects.add(number);
+
+        assertThat(objects).containsExactlyInAnyOrder(dog, car, number, otherthing);
+    }
+
 }
