@@ -23,3 +23,6 @@ The tests check that the list:
 - has the objects in any order (`containsExactlyInAnyOrder`)
 - has one of the objects only once (`containsOnlyOnce`)
 - doesn't have an object that was not added (`doesNotContain`)
+## Exercise 5 - Map
+
+Test that creates a `Map`, adds some keys and checks with `containsKey` that it has one of them.
