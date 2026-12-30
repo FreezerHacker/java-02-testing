@@ -26,3 +26,8 @@ The tests check that the list:
 ## Exercise 5 - Map
 
 Test that creates a `Map`, adds some keys and checks with `containsKey` that it has one of them.
+
+## Exercise 6 - Exception
+
+`ArrayError` class with a method that accesses a position that doesn't exist in an array. The test checks that an `ArrayIndexOutOfBoundsException` is thrown.
+
