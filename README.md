@@ -13,3 +13,13 @@ Test that checks with `isSameAs` that two variables point to the same object, an
 ## Exercise 3 - Identical arrays
 
 Test that checks with `isEqualTo` that two different `int` arrays have the same content.
+
+## Exercise 4 - List of different objects
+
+`Dog` and `Car` classes and a test with a `List<Object>` that has a dog, a car, a `String` and an `Integer`.
+
+The tests check that the list:
+- keeps the insertion order (`containsExactly`)
+- has the objects in any order (`containsExactlyInAnyOrder`)
+- has one of the objects only once (`containsOnlyOnce`)
+- doesn't have an object that was not added (`doesNotContain`)

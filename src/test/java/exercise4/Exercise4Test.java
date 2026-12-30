@@ -47,4 +47,14 @@ public class Exercise4Test {
         assertThat(objects).containsOnlyOnce(car);
     }
 
+    @Test
+    public void notContainObject() {
+        objects.add(dog);
+        objects.add(car);
+        objects.add(otherthing);
+        objects.add(number);
+
+        assertThat(objects).doesNotContain(othermodel);
+    }
+
 }
