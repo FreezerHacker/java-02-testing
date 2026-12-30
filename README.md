@@ -31,3 +31,6 @@ Test that creates a `Map`, adds some keys and checks with `containsKey` that it 
 
 `ArrayError` class with a method that accesses a position that doesn't exist in an array. The test checks that an `ArrayIndexOutOfBoundsException` is thrown.
 
+## Exercise 7 - Empty Optional
+
+Test that creates an empty `Optional` and checks with `isEmpty` that it has no value.
