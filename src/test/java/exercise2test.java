@@ -2,7 +2,7 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThat;
 
 
-public class exercise2test {
+public class Exercise2Test {
 
     Object a = new Object();
     Object b = a;

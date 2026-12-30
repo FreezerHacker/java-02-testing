@@ -1,7 +1,7 @@
 import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class exercise1test {
+public class Exercise1Test {
 
     private int value1 = 2;
     private int value2 = 2;
